@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DWEC05 - Tarea 5 - DAVID AMATE LÓPEZ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .contenedor {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 50px;
+            max-width: 800px;
+            width: 100%;
+        }
+
+        h1 {
+            text-align: center;
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 40px;
+        }
+
+        .info {
+            background: #e7f3ff;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        .info h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .info p {
+            color: #333;
+            line-height: 1.6;
+            margin: 5px 0;
+        }
+
+        .ejercicios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .ejercicio {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .ejercicio:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .ejercicio-numero {
+            font-size: 3em;
+            font-weight: bold;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .ejercicio-titulo {
+            font-size: 1.2em;
+            color: white;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .ejercicio-descripcion {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.95em;
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+
+        .ejercicio-link {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .ejercicio-link:hover {
+            background: #667eea;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .puntos {
+            background: rgba(255, 255, 255, 0.2);
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            color: white;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            color: #666;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #eee;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        .github-link {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.3s ease;
+        }
+
+        .github-link:hover {
+            background: #000;
+        }
+
+        @media (max-width: 768px) {
+            .contenedor {
+                padding: 30px;
+            }
+
+            h1 {
+                font-size: 1.8em;
+            }
+
+            .ejercicios {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <h1>DWEC05 - Tarea 5</h1>
+        <p class="subtitle">DAVID AMATE LÓPEZ - Desarrollo Web en Entorno Cliente</p>
+
+        <div class="info">
+            <h3>📋 Descripción de la Tarea</h3>
+            <p><strong>Unidad:</strong> UT5 - Manipulación del DOM y Eventos</p>
+            <p><strong>Resultado de Aprendizaje:</strong> RA6</p>
+            <p><strong>Puntuación Total:</strong> 10 puntos</p>
+        </div>
+
+        <div class="ejercicios">
+            <!-- Ejercicio 1 -->
+            <div class="ejercicio">
+                <div class="ejercicio-numero">1</div>
+                <div class="ejercicio-titulo">Selección y Modificación</div>
+                <p class="ejercicio-descripcion">
+                    Modificar elementos del DOM existente: título, imágenes, clases y contenido.
+                </p>
+                <a href="ejercicio1/noticias.htm" class="ejercicio-link">Ver Ejercicio</a>
+                <div class="puntos">3 puntos</div>
+            </div>
+
+            <!-- Ejercicio 2 -->
+            <div class="ejercicio">
+                <div class="ejercicio-numero">2</div>
+                <div class="ejercicio-titulo">Creación de Elementos</div>
+                <p class="ejercicio-descripcion">
+                    Crear dinámicamente una tienda con artículos desde un array de datos.
+                </p>
+                <a href="ejercicio2/ejercicio2.htm" class="ejercicio-link">Ver Ejercicio</a>
+                <div class="puntos">3 puntos</div>
+            </div>
+
+            <!-- Ejercicio 3 -->
+            <div class="ejercicio">
+                <div class="ejercicio-numero">3</div>
+                <div class="ejercicio-titulo">DOM y Eventos</div>
+                <p class="ejercicio-descripcion">
+                    Gestión de personas con validaciones, tabla dinámica y eventos.
+                </p>
+                <a href="ejercicio3/ejercicio3.html" class="ejercicio-link">Ver Ejercicio</a>
+                <div class="puntos">4 puntos</div>
+            </div>
+        </div>
+
+        <footer>
+            <p><strong>Desarrollo Web en Entorno Cliente</strong></p>
+            <p>2º DAW - Curso 2024/2025 DAVID AMATE LÓPEZ</p>
+            <p>Fecha de entrega: 30 de noviembre de 2025</p>
+            <a href="https://github.com/dalDAW/DWEC.git" class="github-link" target="_blank">
+                📂 Ver en GitHub
+            </a>
+        </footer>
+    </div>
+</body>
+</html>
